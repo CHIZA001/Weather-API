@@ -1,0 +1,1 @@
+A simple Openweather API call to Frontend
